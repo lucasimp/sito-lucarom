@@ -362,6 +362,10 @@ nav a[aria-current] {
   max-width: 330px;
 }
 /* Incarichi nella presentazione della home: maiuscoletto */
+.incarichi {
+  font-size: 22px;
+  line-height: 1.5;
+}
 .incarichi strong {
   font-variant-caps: small-caps;
   letter-spacing: 0.03em;
@@ -383,6 +387,10 @@ nav a[aria-current] {
 .badge img {
   height: 44px;
   width: auto;
+}
+/* Badge con le scritte su più righe: più alto, per restare leggibile */
+.badge img.badge-alto {
+  height: 88px;
 }
 
 .titolo-pagina {
