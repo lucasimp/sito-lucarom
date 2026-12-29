@@ -1,0 +1,635 @@
+/* Caratteri ospitati sul sito: nessuna richiesta a servizi esterni */
+@font-face {
+  font-family: Cinzel;
+  font-weight: 500;
+  font-display: swap;
+  src: url(../fonts/cinzel-latin-500-normal.woff2) format("woff2");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-latin-400-normal.woff2) format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-latin-ext-400-normal.woff2) format("woff2");
+  unicode-range:
+    U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-greek-400-normal.woff2) format("woff2");
+  unicode-range:
+    U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-greek-ext-400-normal.woff2) format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-latin-400-italic.woff2) format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+FEFF,
+    U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-latin-ext-400-italic.woff2) format("woff2");
+  unicode-range: U+0100-02AF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-greek-400-italic.woff2) format("woff2");
+  unicode-range: U+0370-03FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-greek-ext-400-italic.woff2) format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-latin-600-normal.woff2) format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+FEFF,
+    U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-latin-ext-600-normal.woff2) format("woff2");
+  unicode-range: U+0100-02AF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-greek-600-normal.woff2) format("woff2");
+  unicode-range: U+0370-03FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-weight: 600;
+  font-display: swap;
+  src: url(../fonts/eb-garamond-greek-ext-600-normal.woff2) format("woff2");
+  unicode-range: U+1F00-1FFF;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --ink: #2b3a44;
+  --soft: #55646f;
+  --line: #d3e2eb;
+  --band: #f5fbff;
+  --h: #1f6a8c;
+  --celeste-chiaro: #e3f5ff;
+  --celeste: #a8e1ff;
+  --gold: #b89b5e;
+  --gold-testo: #6e5729;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding-top: 72px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    19px/1.6 "EB Garamond",
+    Garamond,
+    "Iowan Old Style",
+    Palatino,
+    Georgia,
+    serif;
+  overflow-x: clip;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+a {
+  color: inherit;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+.marchio {
+  font-family: Cinzel, "Trajan Pro", Georgia, serif;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+h2 {
+  font-size: clamp(26px, 3.4vw, 34px);
+  margin: 1.6em 0 0.5em;
+  color: var(--h);
+}
+h3 {
+  font-size: 21px;
+  margin: 1.4em 0 0.4em;
+  color: var(--h);
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.testata {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--celeste);
+  color: var(--ink);
+  border-bottom: 1px solid var(--gold);
+}
+.testata .wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px 24px;
+  min-height: 60px;
+  flex-wrap: wrap;
+}
+.marchio {
+  font-size: 20px;
+  text-decoration: none;
+  margin: 0 auto 0 0;
+  padding: 10px 0;
+}
+/* Marchio in testata: EB Garamond, perché Cinzel non ha vere minuscole */
+.testata .marchio {
+  font-family: "EB Garamond", Garamond, Georgia, serif;
+  font-size: 25px;
+}
+nav {
+  display: flex;
+  gap: 4px 18px;
+  flex-wrap: wrap;
+  font-size: 17px;
+  padding: 6px 0;
+}
+nav a {
+  text-decoration: none;
+  padding: 6px 0;
+}
+nav a:hover,
+nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-color: var(--gold-testo);
+}
+@media (max-width: 760px) {
+  .testata {
+    position: static;
+  }
+}
+
+.eroe {
+  background: var(--celeste-chiaro);
+  color: var(--ink);
+}
+.eroe .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+.eroe h1 {
+  font-size: clamp(34px, 5vw, 52px);
+  margin: 0 0 18px;
+  line-height: 1.08;
+}
+.eroe p {
+  font-size: 21px;
+  max-width: 32em;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+.eroe .motto {
+  font-style: italic;
+  color: var(--gold-testo);
+}
+.eroe img {
+  border: 1px solid var(--gold);
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  width: 100%;
+  max-height: 520px;
+}
+/* Foto di apertura con link e didascalia */
+.eroe figure {
+  margin: 0;
+}
+.eroe figure a {
+  display: block;
+}
+.eroe figcaption {
+  margin-top: 8px;
+  font-size: 16px;
+  font-style: italic;
+  color: var(--ink);
+}
+.bottoni {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.bottone {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 1px solid var(--gold);
+  text-decoration: none;
+  font-family: Cinzel, Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+}
+.bottone.pieno {
+  background: var(--gold);
+  color: #1c2a33;
+}
+/* Pulsante con indirizzo email: EB Garamond, per leggere le minuscole */
+.bottone.email {
+  font-family: "EB Garamond", Garamond, Georgia, serif;
+  font-size: 19px;
+  letter-spacing: normal;
+}
+/* Pulsante centrato sotto le colonne (home) */
+.bottone-centrato {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+@media (max-width: 760px) {
+  .eroe .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .eroe img {
+    max-width: 420px;
+  }
+}
+
+.fascia {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--line);
+}
+.fascia.alt {
+  background: var(--band);
+}
+.fascia h2 {
+  margin-top: 0;
+}
+.colonne {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 28px 44px;
+}
+/* Riquadri della home: due per riga, uno solo sugli schermi stretti */
+@media (min-width: 600px) {
+  .colonne.due {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.scheda {
+  text-decoration: none;
+  display: block;
+  border-top: 2px solid var(--gold);
+  padding-top: 14px;
+}
+.scheda h3 {
+  margin: 0 0 6px;
+}
+.scheda p {
+  margin: 0;
+  color: var(--soft);
+}
+.scheda:hover h3 {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+}
+.scheda img {
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  width: 100%;
+  margin-bottom: 14px;
+}
+/* Ritratto accanto alla presentazione nella home */
+.foto-presentazione {
+  width: 100%;
+  max-width: 330px;
+}
+/* Incarichi nella presentazione della home: maiuscoletto */
+.incarichi strong {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+/* Riquadro della home senza immagine: spazio in bianco con le stesse misure */
+.scheda .senza-immagine {
+  aspect-ratio: 3/2;
+  width: 100%;
+  margin-bottom: 14px;
+  background: var(--bg);
+}
+.badge {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 36px;
+  align-items: center;
+  margin-top: 28px;
+}
+.badge img {
+  height: 44px;
+  width: auto;
+}
+
+.titolo-pagina {
+  background: var(--celeste-chiaro);
+  color: var(--ink);
+  padding: 44px 0 36px;
+  border-bottom: 1px solid var(--gold);
+}
+.titolo-pagina h1 {
+  font-size: clamp(32px, 4.6vw, 48px);
+  margin: 0;
+}
+.titolo-pagina p {
+  margin: 10px 0 0;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--ink);
+}
+.titolo-pagina .occhiello {
+  font-style: normal;
+  font-size: 17px;
+  margin: 0 0 10px;
+  color: var(--gold-testo);
+}
+.testo {
+  max-width: 780px;
+  padding-top: 24px;
+  padding-bottom: 64px;
+}
+.testo p,
+.testo li {
+  hyphens: auto;
+}
+.testo blockquote {
+  margin: 1.5em 0;
+  padding: 4px 0 4px 22px;
+  border-left: 3px solid var(--gold);
+  font-style: italic;
+  font-size: 21px;
+}
+.testo hr {
+  border: 0;
+  text-align: center;
+  margin: 2em 0;
+}
+.testo hr::after {
+  content: "❦";
+  color: var(--gold);
+  font-size: 22px;
+}
+.immagine-scritto {
+  margin: 16px 0 8px;
+  max-height: 460px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.opera {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+  margin: 28px 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.opera img {
+  width: 150px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+.opera p {
+  margin: 0 0 10px;
+}
+.opera .rif {
+  font-size: 17px;
+  color: var(--soft);
+}
+@media (max-width: 560px) {
+  .opera {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .opera img {
+    width: 90px;
+  }
+}
+/* Pubblicazione con l'immagine a destra: aggiungere "a-destra" a "opera" */
+.opera.a-destra {
+  grid-template-columns: minmax(0, 1fr) 150px;
+}
+.opera.a-destra img {
+  order: 2;
+}
+@media (max-width: 560px) {
+  .opera.a-destra {
+    grid-template-columns: minmax(0, 1fr) 90px;
+  }
+}
+.scarica {
+  display: inline-block;
+  font-family: Cinzel, Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  border: 1px solid var(--gold);
+  padding: 8px 14px;
+  text-decoration: none;
+  margin: 4px 8px 0 0;
+}
+
+.scritti {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.scritti li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.scritti a {
+  font-size: 20px;
+}
+.scritti time {
+  color: var(--soft);
+  font-size: 16px;
+}
+
+.figura {
+  margin: 28px 0;
+}
+.figura figcaption {
+  font-size: 15px;
+  color: var(--soft);
+  margin-top: 6px;
+}
+.ritratto {
+  float: right;
+  width: min(44%, 260px);
+  margin: 6px 0 16px 28px;
+}
+.indirizzo {
+  font-style: normal;
+}
+dl.contatti {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px 24px;
+}
+dl.contatti dt {
+  font-family: Cinzel, Georgia, serif;
+  font-size: 15px;
+  color: var(--soft);
+  padding-top: 4px;
+}
+dl.contatti dd {
+  margin: 0;
+}
+
+/* Pagina Contatti: citazione, foto con recapiti, licenza */
+.testo .citazione {
+  margin: 1.2em 0 2em;
+  font-size: 24px;
+}
+.citazione p {
+  margin: 0;
+}
+.citazione .autore {
+  font-size: 18px;
+  font-style: normal;
+  color: var(--soft);
+}
+.recapiti {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 28px 44px;
+  align-items: center;
+}
+.recapiti figure {
+  margin: 0;
+}
+.recapiti figure img {
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  width: 100%;
+}
+.recapiti figcaption {
+  margin-top: 8px;
+  font-size: 16px;
+  color: var(--soft);
+}
+.recapiti h2 {
+  margin-top: 0;
+}
+.recapiti address {
+  font-style: normal;
+  margin-bottom: 24px;
+}
+.recapiti p {
+  margin: 0;
+}
+.recapiti p + p {
+  margin-top: 14px;
+}
+.colophon {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 16px;
+  color: var(--soft);
+}
+.colophon p {
+  margin: 0 0 12px;
+  hyphens: none;
+}
+.colophon img {
+  margin-bottom: 8px;
+}
+
+footer {
+  background: var(--celeste);
+  color: var(--ink);
+  padding: 36px 0;
+  font-size: 17px;
+}
+footer .wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 12px 40px;
+}
+footer p {
+  margin: 0 0 6px;
+}
+/* Citazione a destra nel piè di pagina della home */
+footer blockquote {
+  margin: 0;
+}
+/* Pulsante Scrivimi nel piè di pagina */
+footer .bottone {
+  margin-top: 10px;
+}
+footer .marchio {
+  color: var(--ink);
+  padding: 0;
+}
+footer .piccolo {
+  font-size: 15px;
+  color: var(--ink);
+}
